@@ -1,14 +1,3 @@
---[[
-
-    Made by m0tory
-    Last updated on 4/21/2026
-
-    If you make any improvements feel free to DM me and I'll update the github
-
-]]
-
--- // Config
-
 getgenv().safeHookmetamethod = {
 
     ["overwriteProxyMetatable"] = true,  --[[
@@ -128,3 +117,5 @@ got = hookmetamethod(game, "__namecall", function (self, ...)
     return got(self, unpack(args))
     
 end)
+
+print("Bypass Success")
